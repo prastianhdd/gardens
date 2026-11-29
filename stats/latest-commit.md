@@ -2,17 +2,17 @@
 
 | Info | Detail |
 |------|--------|
-| **Total Commits** | 130 |
-| **Hari** | Sabtu |
-| **Waktu** | Siang |
-| **Topik** | Tentang kopi |
-| **Emoji** | 🎯 |
+| **Total Commits** | 131 |
+| **Hari** | Minggu |
+| **Waktu** | Pagi |
+| **Topik** | Tentang perjalanan |
+| **Emoji** | 🌿 |
 
 ---
 
 ## 💬 Pesan Terakhir
 
-> ⭐ Another star added to the constellation
+> 🍕 One more commit, one more slice
 
 ---
 
