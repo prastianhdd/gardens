@@ -2,17 +2,17 @@
 
 | Info | Detail |
 |------|--------|
-| **Total Commits** | 133 |
-| **Hari** | Minggu |
-| **Waktu** | Malam |
-| **Topik** | Tentang perjalanan |
-| **Emoji** | 🦊 |
+| **Total Commits** | 134 |
+| **Hari** | Senin |
+| **Waktu** | Pagi |
+| **Topik** | Tentang kehidupan |
+| **Emoji** | 🌸 |
 
 ---
 
 ## 💬 Pesan Terakhir
 
-> 🎵 Composing commits like music
+> 💡 Ide datang tiba-tiba, langsung commit!
 
 ---
 
