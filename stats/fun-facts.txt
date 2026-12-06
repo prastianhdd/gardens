@@ -142,3 +142,4 @@
 🐙 GitHub memiliki lebih dari 100 juta developer
 ☕ Developer minum rata-rata 3 gelas kopi per hari
 🌟 Setiap commit membuat dunia lebih baik
+💡 Fakta: Commit pertama di GitHub terjadi pada tahun 2008
