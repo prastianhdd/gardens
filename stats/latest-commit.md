@@ -2,17 +2,17 @@
 
 | Info | Detail |
 |------|--------|
-| **Total Commits** | 156 |
-| **Hari** | Minggu |
+| **Total Commits** | 157 |
+| **Hari** | Senin |
 | **Waktu** | Pagi |
-| **Topik** | Tentang persahabatan |
-| **Emoji** | 🦊 |
+| **Topik** | Tentang perjalanan |
+| **Emoji** | 🎮 |
 
 ---
 
 ## 💬 Pesan Terakhir
 
-> ⭐ Another star added to the constellation
+> ⚡ Kecepatan cahaya, commit secepat kilat
 
 ---
 
