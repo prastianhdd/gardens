@@ -2,17 +2,17 @@
 
 | Info | Detail |
 |------|--------|
-| **Total Commits** | 172 |
-| **Hari** | Sabtu |
-| **Waktu** | Malam |
-| **Topik** | Tentang makanan |
-| **Emoji** | 🌟 |
+| **Total Commits** | 173 |
+| **Hari** | Minggu |
+| **Waktu** | Pagi |
+| **Topik** | Tentang alam |
+| **Emoji** | 🚀 |
 
 ---
 
 ## 💬 Pesan Terakhir
 
-> 🤖 01001000 01101001 (Hi in binary)
+> 🎵 Composing commits like music
 
 ---
 
