@@ -2,17 +2,17 @@
 
 | Info | Detail |
 |------|--------|
-| **Total Commits** | 185 |
-| **Hari** | Rabu |
-| **Waktu** | Sore |
-| **Topik** | Tentang perjalanan |
-| **Emoji** | 🎵 |
+| **Total Commits** | 186 |
+| **Hari** | Kamis |
+| **Waktu** | Pagi |
+| **Topik** | Tentang musik |
+| **Emoji** | 🌊 |
 
 ---
 
 ## 💬 Pesan Terakhir
 
-> 🍕 Pizza atau commit? Pilih dua-duanya!
+> 🌈 After every push, there's a rainbow
 
 ---
 
