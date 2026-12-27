@@ -2,17 +2,17 @@
 
 | Info | Detail |
 |------|--------|
-| **Total Commits** | 195 |
-| **Hari** | Sabtu |
-| **Waktu** | Malam |
-| **Topik** | Tentang kopi |
-| **Emoji** | 🏆 |
+| **Total Commits** | 196 |
+| **Hari** | Minggu |
+| **Waktu** | Pagi |
+| **Topik** | Tentang kode |
+| **Emoji** | 🤖 |
 
 ---
 
 ## 💬 Pesan Terakhir
 
-> 🌈 After every push, there's a rainbow
+> 🔥 Hot commit baru aja keluar dari oven
 
 ---
 
