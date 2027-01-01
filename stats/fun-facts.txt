@@ -209,3 +209,4 @@
 🐙 GitHub memiliki lebih dari 100 juta developer
 ⏰ Waktu terbaik untuk coding: tengah malam!
 ☕ Developer minum rata-rata 3 gelas kopi per hari
+💡 Fakta: Commit pertama di GitHub terjadi pada tahun 2008
